@@ -1,0 +1,91 @@
+// ✏️ Modifie ici tes idées de cadeaux : tout le site se met à jour tout seul.
+// `pos` = position de la note dans le sapin (x, y en % de la largeur/hauteur du sapin).
+
+export const gifts = [
+  {
+    id: 1,
+    emoji: "🎁",
+    title: "Bon d'achat",
+    subtitle: "Bershka Brooklyn ou Les Flâneries à La Roche",
+    description:
+      "Un bon d'achat pour que je choisisse moi-même : soit chez Bershka (Brooklyn), soit aux Flâneries à La Roche.",
+    link: null,
+    color: "#ffd166",
+    pos: { x: 50, y: 24 },
+  },
+  {
+    id: 2,
+    emoji: "🫒",
+    title: "Spray à huile rechargeable",
+    subtitle: "Pulvérisateur inox, antifuite",
+    description:
+      "Un pulvérisateur à huile rechargeable en acier inoxydable, pratique pour la cuisine du quotidien.",
+    link: "https://www.amazon.fr/dp/B0GS5LG8ZM",
+    linkLabel: "Voir sur Amazon",
+    color: "#ef476f",
+    pos: { x: 36, y: 48 },
+  },
+  {
+    id: 3,
+    emoji: "🩳",
+    title: "Short de sport",
+    subtitle: "Nike pour la salle — ou bon d'achat",
+    description:
+      "Un short de sport Nike pour aller à la salle. Si tu ne sais pas quelle taille prendre, un bon d'achat fait aussi très bien l'affaire !",
+    link: "https://www.amazon.fr/dp/B07W82S17F",
+    linkLabel: "Voir le short Nike",
+    color: "#06d6a0",
+    pos: { x: 66, y: 60 },
+  },
+  {
+    id: 4,
+    emoji: "⚽",
+    title: "Maillot de mon BDS",
+    subtitle: "Maillot personnalisé (numéro + flocage)",
+    description:
+      "Le maillot officiel de mon BDS, personnalisé. Voici les options à choisir au moment de la commande :",
+    details: [
+      ["Prénom", "Théo"],
+      ["Nom", "CHAUVIERE"],
+      ["Taille du t-shirt", "M"],
+      ["Numéro floqué", "21"],
+      ["Nom floqué", "CHAUVIERE"],
+    ],
+    deadline: "⏰ Commandes ouvertes jusqu'au 4 décembre",
+    link: "https://www.helloasso.com/associations/bureau-des-sports-de-l-esaip-angers/evenements/maillots-bds-esaip",
+    linkLabel: "Commander le maillot",
+    color: "#118ab2",
+    pos: { x: 42, y: 80 },
+  },
+  {
+    id: 5,
+    emoji: "🛋️",
+    title: "Petits coussins",
+    subtitle: "Pour mon canapé gris anthracite",
+    image: "/canape.webp",
+    imageAlt: "Mon canapé gris anthracite en tissu chenille",
+    link: null,
+    color: "#8d99ae",
+    pos: { x: 64, y: 40 },
+  },
+  {
+    id: 6,
+    emoji: "🧹",
+    title: "Aspirateur balai",
+    subtitle: "Clekeif, sans fil",
+    link: "https://www.cdiscount.com/electromenager/aspirateurs-nettoyeurs/clekeif-aspirateur-balai-sans/f-1101410-aacpi39250.html",
+    linkLabel: "Voir sur Cdiscount",
+    color: "#f4845f",
+    pos: { x: 70, y: 80 },
+  },
+  {
+    id: 7,
+    emoji: "🧥",
+    title: "Porte-manteau",
+    subtitle: "Sur pied en bois, 8 crochets",
+    link: "https://www.maisonsdumonde.com/FR/fr/p/portemanteau-sur-pied-en-bois-avec-8-crochets-3-hauteurs-reglables-M24022344.htm",
+    linkLabel: "Voir sur Maisons du Monde",
+    color: "#a0714f",
+    pos: { x: 47, y: 62 },
+  },
+];
