@@ -86,6 +86,7 @@ function Modal({ gift, onClose }) {
 export default function App() {
   const [selected, setSelected] = useState(null);
   const [seen, setSeen] = useState(() => new Set());
+  const [hintClosed, setHintClosed] = useState(false);
 
   const open = (g) => {
     setSelected(g);
@@ -97,6 +98,14 @@ export default function App() {
       <Snow />
       <header>
         <h1>La Liste de Noël numérique de Théo</h1>
+        {!hintClosed && seen.size === 0 && (
+          <p className="hint">
+            <span>👆 Clique sur les petits papiers accrochés au sapin pour découvrir mes idées de cadeaux</span>
+            <button className="hint-close" onClick={() => setHintClosed(true)} aria-label="Fermer le message">
+              ×
+            </button>
+          </p>
+        )}
         <p className="lead">Je vous laisse gérer avec maman pour savoir qui prend quoi 😉</p>
       </header>
 
